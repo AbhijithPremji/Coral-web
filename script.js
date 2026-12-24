@@ -150,12 +150,21 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 4. Button Click Wave & Seating Preference Selection
+  // 4. Button Click Wave & Pop Animation
   document.querySelectorAll(".btn").forEach((button) => {
     button.addEventListener("click", () => {
       button.classList.remove("is-clicked");
       void button.offsetWidth;
       button.classList.add("is-clicked");
+
+      if (
+        button.matches(".header-actions .btn, .drawer-cta") &&
+        !button.disabled
+      ) {
+        button.classList.remove("is-popping");
+        void button.offsetWidth;
+        button.classList.add("is-popping");
+      }
     });
   });
 

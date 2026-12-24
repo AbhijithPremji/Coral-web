@@ -1392,12 +1392,17 @@ p {
   opacity: 0.55;
 }
 
-.reservation-form button[type="submit"]:active {
-  transform: scale(0.86);
+.reservation-form button[type="submit"]:active,
+.header-actions .btn:active,
+.drawer-cta:active {
+  transform: scale(0.92);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.reservation-form button[type="submit"].is-popping {
-  animation: submitPop 0.55s cubic-bezier(0.22, 1.4, 0.36, 1);
+.reservation-form button[type="submit"].is-popping,
+.header-actions .btn.is-popping,
+.drawer-cta.is-popping {
+  animation: submitPop 0.78s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .reservation-form.is-closed button[type="submit"] {
@@ -1684,25 +1689,20 @@ p {
     background-color: var(--cherry);
     box-shadow: 0 10px 26px rgba(155, 21, 36, 0.35);
   }
-  22% {
-    transform: scale(0.82);
+  25% {
+    transform: scale(0.9);
     background-color: var(--cherry-dark);
-    box-shadow: 0 4px 10px rgba(155, 21, 36, 0.25);
+    box-shadow: 0 6px 14px rgba(155, 21, 36, 0.24);
   }
-  50% {
-    transform: scale(1.06);
+  52% {
+    transform: scale(1.025);
     background-color: #1d7a55;
-    box-shadow: 0 14px 30px rgba(29, 122, 85, 0.48);
+    box-shadow: 0 14px 28px rgba(29, 122, 85, 0.38);
   }
-  72% {
-    transform: scale(0.96);
-    background-color: #b31b2c;
-    box-shadow: 0 12px 28px rgba(179, 27, 44, 0.48);
-  }
-  86% {
-    transform: scale(1.02);
+  74% {
+    transform: scale(1.01);
     background-color: #136b75;
-    box-shadow: 0 12px 26px rgba(19, 107, 117, 0.45);
+    box-shadow: 0 12px 26px rgba(19, 107, 117, 0.36);
   }
   100% {
     transform: scale(1);
