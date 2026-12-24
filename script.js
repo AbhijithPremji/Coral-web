@@ -181,7 +181,7 @@ document.addEventListener("DOMContentLoaded", () => {
     partySelect.addEventListener("change", updateEstimatedTotal);
   }
 
-  updateEstimatedTotal();
+  updateEstimatedTotal();  
 
   // 5. Reservation Form Submission & Confirmation Modal
   const reservationForm = document.getElementById("reservationForm");
